@@ -1,0 +1,25 @@
+# Godot 4+
+.godot/
+*.gd.log
+gd.log
+
+# 构建产物与导出凭据
+build/
+*.exe
+*.pck
+*.zip
+*.apk
+*.aab
+export_credentials.cfg
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+*.swp
+*~
+Thumbs.db
+.DS_Store
+
+# 中间产物
+assets/icon_src.jpg
+assets/icon_tmp.wav.import
