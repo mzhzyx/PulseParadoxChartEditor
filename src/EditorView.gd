@@ -73,11 +73,11 @@ func _mouse_button(event: InputEventMouseButton) -> void:
 				core.add_note(t, lane, add_type, 0.5 if add_type == 1 else 0.0)
 				note_selected.emit(core.chart.get("notes", []).size() - 1)
 			Tool.DELETE:
-				var idx := core.note_at(t, lane)
+				var idx: int = core.note_at(t, lane)
 				if idx >= 0:
 					core.remove_note(idx)
 			Tool.SELECT:
-				var idx2 := core.note_at(t, lane)
+				var idx2: int = core.note_at(t, lane)
 				if idx2 >= 0:
 					_dragging_note = idx2
 					_drag_start_pos = event.position
